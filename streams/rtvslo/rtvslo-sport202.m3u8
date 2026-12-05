@@ -1,0 +1,5 @@
+#EXTM3U
+# Created with Qbit Q8V Codec System v3.42.3
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-STREAM-INF:BANDWIDTH=192000,CODECS="mp4a.40.2"
+https://cdn-radio.rtvslo.si/hls/live/2101137/qbit_sportval202/hdntl=exp=1796553027~acl=%2f*~data=hdntl~hmac=c065540e7c8e3edc7c0a2b912f773abd7a7f35d1b882ad676bc3cf3e97dff4fc/chunklist-192.m3u8
