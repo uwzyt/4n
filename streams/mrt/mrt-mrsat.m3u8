@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=128164,CODECS="mp4a.40.2"
+https://vod-c57.interspace.com:443/channel_abr/50/receiver/50_p2/chunks.m3u8?nimblesessionid=124963914&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNiAxMDowMDoyNSBBTSZoYXNoX3ZhbHVlPVpZVHFZaTR1azNhNkRCWGRTcWYrZXc9PSZ2YWxpZG1pbnV0ZXM9MzAmaWQ9NmIxZDFiMzkyNWRjZA==
