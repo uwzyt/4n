@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-STREAM-INF:BANDWIDTH=192000,CODECS="mp4a.40.2"
+https://cdn-radio.rtvslo.si/hls/live/2101137/qbit_otp/hdntl=exp=1797762622~acl=%2f*~data=hdntl~hmac=f3ffa023d19b2535d23cb348c8231aa896f82c13bb06a75f30db02074ea983a2/chunklist-192.m3u8

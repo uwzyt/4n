@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=99288,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_marrakech/chunks.m3u8?token=czYBEdsKur5p8D_AhDmDp7Hllu47OJ46xLTdUzpiA8w&token_path=/live/radio_marrakech&expires=1797681779

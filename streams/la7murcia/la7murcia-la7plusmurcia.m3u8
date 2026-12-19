@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=31200000,RESOLUTION=1920x1080
+https://rtv-murcia-live.globalmest.com/secundario/smil:secundario.smil/chunklist_w782204774_b31200000.m3u8?auth_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfa2V5Ijoia2V5MyIsImV4cCI6MTc5NzY3ODg4OH0.ZRU-ZPgXWYtQ-tS8d-4JIpqglLNmyzi8X-LU42DZ2qY
+#EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=1280x720
+https://rtv-murcia-live.globalmest.com/secundario/smil:secundario.smil/chunklist_w782204774_b1500000.m3u8?auth_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfa2V5Ijoia2V5MyIsImV4cCI6MTc5NzY3ODg4OH0.ZRU-ZPgXWYtQ-tS8d-4JIpqglLNmyzi8X-LU42DZ2qY
+#EXT-X-STREAM-INF:BANDWIDTH=365000,RESOLUTION=640x480
+https://rtv-murcia-live.globalmest.com/secundario/smil:secundario.smil/chunklist_w782204774_b365000.m3u8?auth_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfa2V5Ijoia2V5MyIsImV4cCI6MTc5NzY3ODg4OH0.ZRU-ZPgXWYtQ-tS8d-4JIpqglLNmyzi8X-LU42DZ2qY
