@@ -1,0 +1,12 @@
+#EXTM3U
+#EXT-X-VERSION:6
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="source_audio",NAME="Audio_482",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="https://live.libyaalahrar.tv/live/1798293600/gY_DfjTS/GoXrIa94aslnsUyCa6hXGw/tv/chunklist_5_audio_CmILQTgA_llhls.m3u8?session=143784_2tNMiGaz"
+
+
+#EXT-X-STREAM-INF:BANDWIDTH=1664277,RESOLUTION=1280x720,FRAME-RATE=25.000,CODECS="avc1.64001f,mp4a.40.2",AUDIO="source_audio"
+https://live.libyaalahrar.tv/live/1798293600/gY_DfjTS/GoXrIa94aslnsUyCa6hXGw/tv/chunklist_2_video_CmILQTgA_llhls.m3u8?session=143784_2tNMiGaz
+#EXT-X-STREAM-INF:BANDWIDTH=764277,RESOLUTION=854x480,FRAME-RATE=25.000,CODECS="avc1.64001e,mp4a.40.2",AUDIO="source_audio"
+https://live.libyaalahrar.tv/live/1798293600/gY_DfjTS/GoXrIa94aslnsUyCa6hXGw/tv/chunklist_3_video_CmILQTgA_llhls.m3u8?session=143784_2tNMiGaz
+#EXT-X-STREAM-INF:BANDWIDTH=464277,RESOLUTION=640x360,FRAME-RATE=25.000,CODECS="avc1.64001e,mp4a.40.2",AUDIO="source_audio"
+https://live.libyaalahrar.tv/live/1798293600/gY_DfjTS/GoXrIa94aslnsUyCa6hXGw/tv/chunklist_4_video_CmILQTgA_llhls.m3u8?session=143784_2tNMiGaz

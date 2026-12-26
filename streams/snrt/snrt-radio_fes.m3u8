@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=99681,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_fes/chunks.m3u8?token=A7S43HV_NPA7Lq-lkN87Ks3qPZxPXG22vJ9RgKihm2M&token_path=/live/radio_fes&expires=1798290024

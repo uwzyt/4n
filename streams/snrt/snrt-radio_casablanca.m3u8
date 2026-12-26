@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=99494,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_casablanca/chunks.m3u8?token=KQa9BChsDIR1TmjyPyxd0GxW8gg42po7PJTaga3kp58&token_path=/live/radio_casablanca&expires=1798290024

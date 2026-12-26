@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=99655,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_agadir/chunks.m3u8?token=AT3KlKWFVoWJQWSB8devY4qMQvQMhdjd8To-yTCQOhM&token_path=/live/radio_agadir&expires=1798290023

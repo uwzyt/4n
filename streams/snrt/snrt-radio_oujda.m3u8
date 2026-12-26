@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=98934,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_oujda/chunks.m3u8?token=cJE6GqaP-9srd5wPHhpgQNsDDwoH7QQEQ0ncKpph_3g&token_path=/live/radio_oujda&expires=1798290025
