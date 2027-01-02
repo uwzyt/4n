@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=98942,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_inter/chunks.m3u8?token=Chx7uKL6N3O6P4OituMuaBOrxJymg-H99GfGLPMMLDM&token_path=/live/radio_inter&expires=1798891361

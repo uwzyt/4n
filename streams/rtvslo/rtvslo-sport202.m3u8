@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-STREAM-INF:BANDWIDTH=192000,CODECS="mp4a.40.2"
+https://cdn-radio.rtvslo.si/hls/live/2101137/qbit_sportval202/hdntl=exp=1798972236~acl=%2f*~data=hdntl~hmac=9ce38d3012aa02e26e49de6026c0aff3371f7f32d47039a14454f5831b4e1ade/chunklist-192.m3u8

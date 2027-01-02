@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=98727,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_houceima/chunks.m3u8?token=peAPbjHrQClb9LGkfXLIGekySj4WtZseHR9_rH5x3a0&token_path=/live/radio_houceima&expires=1798891363

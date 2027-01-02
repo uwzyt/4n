@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=99310,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_laayoune/chunks.m3u8?token=EPesiVhNTbm4nP_sYOyTiMsgi8T7z4EhUIi9gxtpK7E&token_path=/live/radio_laayoune&expires=1798891365

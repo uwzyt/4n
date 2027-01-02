@@ -1,0 +1,4 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-STREAM-INF:BANDWIDTH=99873,CODECS="mp4a.40.2"
+https://cdn.live.easybroadcast.io/live/radio_dakhla/chunks.m3u8?token=JuhTcTQApM42WbD8P3sXvNNUlaS_3sAjP_ldDwii4fI&token_path=/live/radio_dakhla&expires=1798891362
